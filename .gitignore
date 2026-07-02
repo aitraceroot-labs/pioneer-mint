@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+.DS_Store
+*.log
+*.map
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.tgz

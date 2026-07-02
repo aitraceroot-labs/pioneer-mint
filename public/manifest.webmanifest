@@ -1,0 +1,16 @@
+{
+  "name": "Pioneer Badge Free Mint",
+  "short_name": "Pioneer Badge",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#02070a",
+  "theme_color": "#02070a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
